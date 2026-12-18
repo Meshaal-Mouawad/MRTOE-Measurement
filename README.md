@@ -60,3 +60,33 @@ software, FLIR records, or other restricted materials.
 Original public deposit: https://doi.org/10.5281/zenodo.20683004
 
 Journal manuscript: *Measurement*, Elsevier (submission preparation).
+
+## Acta IMEKO submission 2644
+
+Submitted: 18 December 2026.
+
+Current manuscript:
+[Final manuscript](manuscript/MRTOE_Acta_IMEKO_Manuscript_Final.pdf)
+
+[Submission record](manuscript/SUBMISSION_STATUS.md)
+
+Published replication dataset:
+https://doi.org/10.7910/DVN/0N8A5I
+
+### Additional independently verified comparison
+
+Run the Appendix C comparison:
+
+    python verify_appendix_c.py
+
+Expected output:
+[Appendix C results](checks/appendix_c_results.txt)
+
+Independent verification:
+- 24/24 numerical scores reproduced.
+- 4800/4800 selection-mask entries verified.
+- Maximum absolute discrepancy: 1.203e-14 degrees Celsius.
+- Zero outstanding Appendix C findings.
+
+Appendix C was developed after the original V1 dataset
+release. The published replication archive is unchanged.
